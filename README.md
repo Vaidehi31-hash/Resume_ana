@@ -1,2 +1,4 @@
-# Resume_ana
-It helps students analyse their resume on the basis of ATS system
+# Resume\_ana
+
+It helps students analyse their resume on the basis of ATS system. Changes made in readme.md
+
